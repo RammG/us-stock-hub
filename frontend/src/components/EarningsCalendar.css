@@ -1,0 +1,84 @@
+.earnings-calendar {
+  background: var(--bg-primary);
+  border-radius: 0.75rem;
+  box-shadow: var(--shadow);
+  padding: 1rem;
+}
+
+.earnings-loading,
+.no-earnings {
+  color: var(--text-muted);
+  font-size: 0.875rem;
+  text-align: center;
+  padding: 1rem;
+}
+
+.earnings-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.earnings-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.625rem 0.75rem;
+  background: var(--bg-secondary);
+  border-radius: 0.5rem;
+  border-left: 3px solid var(--border);
+}
+
+.earnings-item.today {
+  border-left-color: var(--danger);
+  background: #fef2f2;
+}
+
+.earnings-item.soon {
+  border-left-color: var(--warning);
+  background: #fffbeb;
+}
+
+.earnings-item.upcoming {
+  border-left-color: var(--primary);
+}
+
+.earnings-symbol {
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  min-width: 60px;
+}
+
+.earnings-date {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex: 1;
+}
+
+.earnings-date .date {
+  font-size: 0.8125rem;
+  color: var(--text-secondary);
+}
+
+.earnings-date .days-until {
+  font-size: 0.6875rem;
+  font-weight: 600;
+  color: var(--text-muted);
+}
+
+.earnings-item.today .days-until {
+  color: var(--danger);
+}
+
+.earnings-item.soon .days-until {
+  color: var(--warning);
+}
+
+.earnings-eps {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  text-align: right;
+  min-width: 70px;
+}

@@ -1,0 +1,41 @@
+.symbol-input-form {
+  margin-bottom: 1.5rem;
+}
+
+.symbol-input-wrapper {
+  display: flex;
+  gap: 0.5rem;
+  max-width: 400px;
+}
+
+.symbol-input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  border: 2px solid var(--border);
+  border-radius: 0.5rem;
+  outline: none;
+  transition: border-color 0.15s;
+}
+
+.symbol-input:focus {
+  border-color: var(--primary);
+}
+
+.symbol-input::placeholder {
+  text-transform: none;
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+.symbol-submit {
+  white-space: nowrap;
+}
+
+.symbol-error {
+  margin-top: 0.5rem;
+  color: var(--danger);
+  font-size: 0.875rem;
+}
